@@ -39,7 +39,7 @@
     "@google-cloud/cloudbuild": "^6.0.0",
     "@google-cloud/storage": "^9.0.0",
     "chalk": "^6.0.0",
-    "globby": "^16.0.0",
+    "globby": "^17.0.0",
     "google-auth-library": "^11.0.0",
     "js-yaml": "^5.0.0",
     "meow": "^14.0.0",
